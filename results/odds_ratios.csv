@@ -1,0 +1,12 @@
+,odds_ratio,ci_low,ci_high,p_value
+Intercept,0.0,0.0,209.115,0.137
+C(Nausea)[T.yes],3.204,1.34,7.661,0.009
+C(Loss_of_Appetite)[T.yes],1.146,0.497,2.646,0.749
+"C(Peritonitis, Treatment('no'))[T.generalized]",2.132,0.28,16.248,0.465
+"C(Peritonitis, Treatment('no'))[T.local]",3.03,0.894,10.274,0.075
+C(Sex)[T.male],0.767,0.352,1.672,0.504
+WBC_Count,1.142,1.048,1.244,0.002
+log_CRP,1.35,0.983,1.854,0.064
+Body_Temperature,1.092,0.608,1.96,0.768
+Appendix_Diameter,6.836,4.374,10.685,0.0
+Age,0.984,0.87,1.113,0.793
