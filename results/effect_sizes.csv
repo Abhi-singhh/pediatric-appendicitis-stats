@@ -1,0 +1,6 @@
+feature,mean_diff,ci_low,ci_high,cohens_d
+WBC_Count,3.95,3.26,4.65,0.79
+CRP,33.19,26.31,40.06,0.6
+Appendix_Diameter,3.66,3.36,3.96,1.85
+Body_Temperature,0.29,0.15,0.42,0.32
+Neutrophil_Percentage,10.43,8.3,12.57,0.77

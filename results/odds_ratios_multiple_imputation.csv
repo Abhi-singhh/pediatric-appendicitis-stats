@@ -1,0 +1,12 @@
+,odds_ratio,ci_low,ci_high,p_value
+const,0.0,0.0,0.011,0.007
+WBC_Count,1.072,1.014,1.133,0.014
+Body_Temperature,1.265,0.917,1.745,0.153
+Appendix_Diameter,2.757,2.242,3.391,0.0
+Nausea,1.295,0.741,2.264,0.364
+Loss_of_Appetite,1.357,0.774,2.381,0.287
+Sex,1.194,0.716,1.99,0.496
+Age,1.006,0.934,1.084,0.866
+Peritonitis_local,2.873,1.473,5.606,0.002
+Peritonitis_generalized,4.341,1.146,16.448,0.031
+log_CRP,1.034,0.868,1.232,0.708

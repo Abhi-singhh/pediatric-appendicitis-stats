@@ -1,0 +1,5 @@
+model,AUC,ci_low,ci_high
+Logistic regression,0.952,0.938,0.965
+Random forest,0.959,0.947,0.971
+Gradient boosting,0.963,0.951,0.975
+Alvarado score,0.733,0.698,0.768
